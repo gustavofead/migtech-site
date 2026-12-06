@@ -89,6 +89,11 @@ img { max-width: 100%; display: block; }
 .cine.andou .cine-dica { opacity: 0; }
 @media (max-width: 760px) {
   .momento, .momento--direita { left: var(--gutter); right: var(--gutter); bottom: 10vh; }
+  /* Bloco final no celular: ocupa a largura entre as margens, sem o translate(-50%) do desktop */
+  .momento--centro { width: auto; max-width: none; transform: translateY(24px); bottom: 16vh; }
+  .momento--centro.ativo { transform: none; }
+  .momento--centro .destaque { font-size: 26px; margin-bottom: .9em; text-wrap: balance; }
+  .momento--centro .botao { display: flex; width: 100%; max-width: 320px; margin: 0 auto; padding: 18px 24px; font-size: 16px; }
 }
 
 /* ── Tipografia (migtech.dev.br) ──────────────────────────────────────── */
